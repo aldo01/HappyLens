@@ -1,0 +1,630 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		025D49747F31BF30BE7CD3A6 /* MediaProject.swift in Sources */ = {isa = PBXBuildFile; fileRef = 418031C7E53DBE1D70BC770C /* MediaProject.swift */; };
+		0491DB30980800F586FAD653 /* ProjectService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5C2BACEB0E5F477F8EEE08 /* ProjectService.swift */; };
+		111797F912151607ED5A402B /* HappyLensApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7089C861E2CA4DA2AC5784B7 /* HappyLensApp.swift */; };
+		156006DE69B4FEE5414FA05B /* CaptionSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64D3896373122E48E7486FCF /* CaptionSelectionView.swift */; };
+		211174F89418FB09B5585407 /* CameraPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E7C5210CCD31E340A39EB42 /* CameraPreviewView.swift */; };
+		27A00DE961802CF7C44CD231 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A3E89567CB7DAD8FF5D9936D /* Assets.xcassets */; };
+		2A2052C6FCB88906D0A9237D /* CaptionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A4056BE59424EF3B0223972 /* CaptionService.swift */; };
+		36A9174043040EC296E7AE7F /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7ACE8815E16FA0AFEC4F474D /* Theme.swift */; };
+		4655E7569FE913F128A387C9 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0790AC16F78D5D88DCEBE67 /* AppState.swift */; };
+		553F8796EE091971D96673BC /* NetworkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 475A9637F8937E52F70BB17F /* NetworkClient.swift */; };
+		61048557629BB9E383AF2836 /* ReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0953AF5FB71B9A05DB8475D3 /* ReviewView.swift */; };
+		6BF38D12D17EDEAB47039232 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = D76C98FCB44E3913C08FDF54 /* User.swift */; };
+		81A14D38BC778D91B49F8A65 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA9B9567F48A8182CDE28F23 /* HomeViewModel.swift */; };
+		9B900FB220C24FF11A4465D0 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E60785786413C26E93478F2 /* OnboardingView.swift */; };
+		9C989684C857B77DE2459B98 /* CameraSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = D320DF1CD93D42894A7D8256 /* CameraSession.swift */; };
+		A23DAD41F385FBC14D0F39AF /* HappyLensTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98571C5DB8F7BBC84981807A /* HappyLensTests.swift */; };
+		A36A15249554F84023A3A7C7 /* AIAnalysisService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F275A546F402649ACA73621D /* AIAnalysisService.swift */; };
+		C03D7A67F7C2DBC13E2CA2D9 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9271755717CD0A09ADFF493A /* HomeView.swift */; };
+		C086C669B67E8021A8454EA3 /* AIAnalysis.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18C0D8EA02B0917FB8514A59 /* AIAnalysis.swift */; };
+		C1224533320EF61DF07AAA4D /* OnboardingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB5C180F9BC9B56AE801A037 /* OnboardingViewModel.swift */; };
+		C19E4B6FFC0BA83AB42B7A2B /* MediaUploadService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E1268E6A3D39F167DAC87A2 /* MediaUploadService.swift */; };
+		C2F951A3DDA9200A0E79A2B1 /* ReviewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F0F09A16DBC7B322823E5E1 /* ReviewViewModel.swift */; };
+		D7126FCEAA44F99F0DB38529 /* ScoreComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 692B9E31488A37638FFB2569 /* ScoreComponents.swift */; };
+		E060A20277E4904E6A7101CD /* ExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6330E558F4295224798986D3 /* ExportView.swift */; };
+		ED2E0FF47C7DF8373C79E795 /* CameraViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9CBD44638E22B19061F4C1B /* CameraViewModel.swift */; };
+		EF311D3528A8E12379B98604 /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22B85E21EE0D4B6202ACCDC7 /* AuthService.swift */; };
+		F2CED851E3BC0699DCE2CA18 /* CameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9F91F992F0B7C5FFDD01848 /* CameraView.swift */; };
+		F8176D2FF908446854054A76 /* ContentModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83A5810CEE852382632D0571 /* ContentModels.swift */; };
+		FD435DCE2189BFB3F6129AAA /* ExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D1A43ADC23B82E2145623CF /* ExportService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B4A8B5BE155B1B48DCF2CABB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A556D7582518F1BE29F39C68 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 306D58B076B5B81BE113BD1E;
+			remoteInfo = HappyLens;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0953AF5FB71B9A05DB8475D3 /* ReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewView.swift; sourceTree = "<group>"; };
+		18C0D8EA02B0917FB8514A59 /* AIAnalysis.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIAnalysis.swift; sourceTree = "<group>"; };
+		1D1A43ADC23B82E2145623CF /* ExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportService.swift; sourceTree = "<group>"; };
+		1F0F09A16DBC7B322823E5E1 /* ReviewViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewViewModel.swift; sourceTree = "<group>"; };
+		22B85E21EE0D4B6202ACCDC7 /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
+		2561ADC8C25493AA7439528E /* HappyLens.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = HappyLens.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		26608CDBDD16966F547C92C8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		3A5C2BACEB0E5F477F8EEE08 /* ProjectService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectService.swift; sourceTree = "<group>"; };
+		418031C7E53DBE1D70BC770C /* MediaProject.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaProject.swift; sourceTree = "<group>"; };
+		475A9637F8937E52F70BB17F /* NetworkClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkClient.swift; sourceTree = "<group>"; };
+		6330E558F4295224798986D3 /* ExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportView.swift; sourceTree = "<group>"; };
+		64D3896373122E48E7486FCF /* CaptionSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptionSelectionView.swift; sourceTree = "<group>"; };
+		692B9E31488A37638FFB2569 /* ScoreComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreComponents.swift; sourceTree = "<group>"; };
+		7089C861E2CA4DA2AC5784B7 /* HappyLensApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HappyLensApp.swift; sourceTree = "<group>"; };
+		7A4056BE59424EF3B0223972 /* CaptionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptionService.swift; sourceTree = "<group>"; };
+		7ACE8815E16FA0AFEC4F474D /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		7E60785786413C26E93478F2 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		7E7C5210CCD31E340A39EB42 /* CameraPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPreviewView.swift; sourceTree = "<group>"; };
+		83A5810CEE852382632D0571 /* ContentModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentModels.swift; sourceTree = "<group>"; };
+		9271755717CD0A09ADFF493A /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		98571C5DB8F7BBC84981807A /* HappyLensTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HappyLensTests.swift; sourceTree = "<group>"; };
+		9E1268E6A3D39F167DAC87A2 /* MediaUploadService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaUploadService.swift; sourceTree = "<group>"; };
+		A3E89567CB7DAD8FF5D9936D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C0790AC16F78D5D88DCEBE67 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		CFCE66535B87EB1755020187 /* HappyLensTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HappyLensTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D320DF1CD93D42894A7D8256 /* CameraSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraSession.swift; sourceTree = "<group>"; };
+		D76C98FCB44E3913C08FDF54 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		D9CBD44638E22B19061F4C1B /* CameraViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraViewModel.swift; sourceTree = "<group>"; };
+		E9F91F992F0B7C5FFDD01848 /* CameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraView.swift; sourceTree = "<group>"; };
+		EA9B9567F48A8182CDE28F23 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		F275A546F402649ACA73621D /* AIAnalysisService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIAnalysisService.swift; sourceTree = "<group>"; };
+		FB5C180F9BC9B56AE801A037 /* OnboardingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingViewModel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0676F4282B00B9F682C0B53F /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				7E60785786413C26E93478F2 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		1D7DDD901240A4321782BF54 /* Camera */ = {
+			isa = PBXGroup;
+			children = (
+				E9F91F992F0B7C5FFDD01848 /* CameraView.swift */,
+			);
+			path = Camera;
+			sourceTree = "<group>";
+		};
+		4757FEFCFE0320AA1BD755A2 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				C0790AC16F78D5D88DCEBE67 /* AppState.swift */,
+				7089C861E2CA4DA2AC5784B7 /* HappyLensApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		4C49EF1FE35E175DA8DA876D /* Review */ = {
+			isa = PBXGroup;
+			children = (
+				0953AF5FB71B9A05DB8475D3 /* ReviewView.swift */,
+			);
+			path = Review;
+			sourceTree = "<group>";
+		};
+		574C2092D5C046280AAE7D97 /* HappyLensTests */ = {
+			isa = PBXGroup;
+			children = (
+				98571C5DB8F7BBC84981807A /* HappyLensTests.swift */,
+			);
+			path = HappyLensTests;
+			sourceTree = "<group>";
+		};
+		764227643F78FA20A17F7EB7 /* Camera */ = {
+			isa = PBXGroup;
+			children = (
+				7E7C5210CCD31E340A39EB42 /* CameraPreviewView.swift */,
+				D320DF1CD93D42894A7D8256 /* CameraSession.swift */,
+			);
+			path = Camera;
+			sourceTree = "<group>";
+		};
+		7774353C4569935EDEB78460 /* Caption */ = {
+			isa = PBXGroup;
+			children = (
+				64D3896373122E48E7486FCF /* CaptionSelectionView.swift */,
+			);
+			path = Caption;
+			sourceTree = "<group>";
+		};
+		7D389010143E203E078EA685 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				692B9E31488A37638FFB2569 /* ScoreComponents.swift */,
+				7ACE8815E16FA0AFEC4F474D /* Theme.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		7D709E44E8C6AB94B03FDDA8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2561ADC8C25493AA7439528E /* HappyLens.app */,
+				CFCE66535B87EB1755020187 /* HappyLensTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		803AC5E559FBD2240A2BF4CE /* Export */ = {
+			isa = PBXGroup;
+			children = (
+				6330E558F4295224798986D3 /* ExportView.swift */,
+			);
+			path = Export;
+			sourceTree = "<group>";
+		};
+		87A2D7BDF5210221AD4735AC /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A3E89567CB7DAD8FF5D9936D /* Assets.xcassets */,
+				26608CDBDD16966F547C92C8 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		8B251711B184C750B26211AE /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				18C0D8EA02B0917FB8514A59 /* AIAnalysis.swift */,
+				83A5810CEE852382632D0571 /* ContentModels.swift */,
+				418031C7E53DBE1D70BC770C /* MediaProject.swift */,
+				D76C98FCB44E3913C08FDF54 /* User.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		94CDBB8DE60EAE6ECEA5ED65 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				1D7DDD901240A4321782BF54 /* Camera */,
+				7774353C4569935EDEB78460 /* Caption */,
+				803AC5E559FBD2240A2BF4CE /* Export */,
+				F8C881A53EB069224BB693DB /* Home */,
+				0676F4282B00B9F682C0B53F /* Onboarding */,
+				4C49EF1FE35E175DA8DA876D /* Review */,
+				7D389010143E203E078EA685 /* Shared */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B7866116F99A2A86B53F2E0D = {
+			isa = PBXGroup;
+			children = (
+				CD101C26A5BB78F18DB98666 /* HappyLens */,
+				574C2092D5C046280AAE7D97 /* HappyLensTests */,
+				7D709E44E8C6AB94B03FDDA8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CD101C26A5BB78F18DB98666 /* HappyLens */ = {
+			isa = PBXGroup;
+			children = (
+				4757FEFCFE0320AA1BD755A2 /* App */,
+				764227643F78FA20A17F7EB7 /* Camera */,
+				8B251711B184C750B26211AE /* Models */,
+				87A2D7BDF5210221AD4735AC /* Resources */,
+				E2AF3E3C96663BFBD787617E /* Services */,
+				F4BE413257F13490EF78FE82 /* ViewModels */,
+				94CDBB8DE60EAE6ECEA5ED65 /* Views */,
+			);
+			path = HappyLens;
+			sourceTree = "<group>";
+		};
+		E2AF3E3C96663BFBD787617E /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				F275A546F402649ACA73621D /* AIAnalysisService.swift */,
+				22B85E21EE0D4B6202ACCDC7 /* AuthService.swift */,
+				7A4056BE59424EF3B0223972 /* CaptionService.swift */,
+				1D1A43ADC23B82E2145623CF /* ExportService.swift */,
+				9E1268E6A3D39F167DAC87A2 /* MediaUploadService.swift */,
+				475A9637F8937E52F70BB17F /* NetworkClient.swift */,
+				3A5C2BACEB0E5F477F8EEE08 /* ProjectService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		F4BE413257F13490EF78FE82 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				D9CBD44638E22B19061F4C1B /* CameraViewModel.swift */,
+				EA9B9567F48A8182CDE28F23 /* HomeViewModel.swift */,
+				FB5C180F9BC9B56AE801A037 /* OnboardingViewModel.swift */,
+				1F0F09A16DBC7B322823E5E1 /* ReviewViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		F8C881A53EB069224BB693DB /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				9271755717CD0A09ADFF493A /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		306D58B076B5B81BE113BD1E /* HappyLens */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BDF026878BA0247375A5F4EF /* Build configuration list for PBXNativeTarget "HappyLens" */;
+			buildPhases = (
+				F0D8EC563D65C385B3F8126F /* Sources */,
+				E6CCD03CAADB57C61B2C05C5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HappyLens;
+			packageProductDependencies = (
+			);
+			productName = HappyLens;
+			productReference = 2561ADC8C25493AA7439528E /* HappyLens.app */;
+			productType = "com.apple.product-type.application";
+		};
+		93B1A1117D6802D9B33E43F3 /* HappyLensTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9F37532F8C05669A1919F01B /* Build configuration list for PBXNativeTarget "HappyLensTests" */;
+			buildPhases = (
+				C109EFF2474496791E09CA41 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				ADBC7CEDB9C8CFABFAFE6D18 /* PBXTargetDependency */,
+			);
+			name = HappyLensTests;
+			packageProductDependencies = (
+			);
+			productName = HappyLensTests;
+			productReference = CFCE66535B87EB1755020187 /* HappyLensTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A556D7582518F1BE29F39C68 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					306D58B076B5B81BE113BD1E = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					93B1A1117D6802D9B33E43F3 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 3203EBC7D1DF2F0067758946 /* Build configuration list for PBXProject "HappyLens" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = B7866116F99A2A86B53F2E0D;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 7D709E44E8C6AB94B03FDDA8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				306D58B076B5B81BE113BD1E /* HappyLens */,
+				93B1A1117D6802D9B33E43F3 /* HappyLensTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E6CCD03CAADB57C61B2C05C5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				27A00DE961802CF7C44CD231 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C109EFF2474496791E09CA41 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A23DAD41F385FBC14D0F39AF /* HappyLensTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F0D8EC563D65C385B3F8126F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C086C669B67E8021A8454EA3 /* AIAnalysis.swift in Sources */,
+				A36A15249554F84023A3A7C7 /* AIAnalysisService.swift in Sources */,
+				4655E7569FE913F128A387C9 /* AppState.swift in Sources */,
+				EF311D3528A8E12379B98604 /* AuthService.swift in Sources */,
+				211174F89418FB09B5585407 /* CameraPreviewView.swift in Sources */,
+				9C989684C857B77DE2459B98 /* CameraSession.swift in Sources */,
+				F2CED851E3BC0699DCE2CA18 /* CameraView.swift in Sources */,
+				ED2E0FF47C7DF8373C79E795 /* CameraViewModel.swift in Sources */,
+				156006DE69B4FEE5414FA05B /* CaptionSelectionView.swift in Sources */,
+				2A2052C6FCB88906D0A9237D /* CaptionService.swift in Sources */,
+				F8176D2FF908446854054A76 /* ContentModels.swift in Sources */,
+				FD435DCE2189BFB3F6129AAA /* ExportService.swift in Sources */,
+				E060A20277E4904E6A7101CD /* ExportView.swift in Sources */,
+				111797F912151607ED5A402B /* HappyLensApp.swift in Sources */,
+				C03D7A67F7C2DBC13E2CA2D9 /* HomeView.swift in Sources */,
+				81A14D38BC778D91B49F8A65 /* HomeViewModel.swift in Sources */,
+				025D49747F31BF30BE7CD3A6 /* MediaProject.swift in Sources */,
+				C19E4B6FFC0BA83AB42B7A2B /* MediaUploadService.swift in Sources */,
+				553F8796EE091971D96673BC /* NetworkClient.swift in Sources */,
+				9B900FB220C24FF11A4465D0 /* OnboardingView.swift in Sources */,
+				C1224533320EF61DF07AAA4D /* OnboardingViewModel.swift in Sources */,
+				0491DB30980800F586FAD653 /* ProjectService.swift in Sources */,
+				61048557629BB9E383AF2836 /* ReviewView.swift in Sources */,
+				C2F951A3DDA9200A0E79A2B1 /* ReviewViewModel.swift in Sources */,
+				D7126FCEAA44F99F0DB38529 /* ScoreComponents.swift in Sources */,
+				36A9174043040EC296E7AE7F /* Theme.swift in Sources */,
+				6BF38D12D17EDEAB47039232 /* User.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		ADBC7CEDB9C8CFABFAFE6D18 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 306D58B076B5B81BE113BD1E /* HappyLens */;
+			targetProxy = B4A8B5BE155B1B48DCF2CABB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		17892C38D4464B5F4AD33D24 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = HappyLens/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3937EF73FF2F86A85459289F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = HappyLens/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		77D680D7D3A39D90E93CE33C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HappyLens.app/HappyLens";
+			};
+			name = Debug;
+		};
+		A497E4C327EA2DB990081298 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HappyLens.app/HappyLens";
+			};
+			name = Release;
+		};
+		B5ABB4DFE041EBA32F4937C2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.happylens.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.10;
+			};
+			name = Debug;
+		};
+		C4C75854298F9455B5E04D47 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.happylens.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.10;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3203EBC7D1DF2F0067758946 /* Build configuration list for PBXProject "HappyLens" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B5ABB4DFE041EBA32F4937C2 /* Debug */,
+				C4C75854298F9455B5E04D47 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9F37532F8C05669A1919F01B /* Build configuration list for PBXNativeTarget "HappyLensTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				77D680D7D3A39D90E93CE33C /* Debug */,
+				A497E4C327EA2DB990081298 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BDF026878BA0247375A5F4EF /* Build configuration list for PBXNativeTarget "HappyLens" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3937EF73FF2F86A85459289F /* Debug */,
+				17892C38D4464B5F4AD33D24 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A556D7582518F1BE29F39C68 /* Project object */;
+}
